@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/raghav-pathak/LEETCODE/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/raghav-pathak/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/raghav-pathak/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raghav-pathak/LEETCODE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raghav-pathak/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/raghav-pathak/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/raghav-pathak/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/raghav-pathak/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/raghav-pathak/LEETCODE/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/raghav-pathak/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/raghav-pathak/LEETCODE/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/raghav-pathak/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/raghav-pathak/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/raghav-pathak/LEETCODE/tree/master/3693-climbing-stairs-ii) |
